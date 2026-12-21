@@ -16,12 +16,21 @@
       <section>
         <h2>Видео</h2>
         <video controls poster="./media/poster.svg">
-          <!-- TODO: source -->
+          <source src="https://w3.org" type="video/mp4" />
         </video>
       </section>
       <section>
         <h2>Аудио</h2>
-        <audio controls><!-- TODO: source --></audio>
+        <audio controls>
+          <source src="https://w3.org" type="audio/mpeg" />
+        </audio>
+      </section>
+      <section>
+        <h2>Справка (дополнительное задание)</h2>
+        <figure>
+          <iframe title="Справочная страница района" src="./embedded/info.html"></iframe>
+          <figcaption>Встроенная локальная страница со справочной информацией по району.</figcaption>
+        </figure>
       </section>
     </main>
   </body>
